@@ -3,15 +3,15 @@
   "absolute_feuchte": 3.95,
   "brandampel": "gelb",
   "co2": 446.0,
-  "feuchte": 74.89,
-  "nox": 3.0,
-  "pm03": 1026.0,
-  "pm1": 24.5,
-  "pm10": 47.2,
-  "pm25": 29.7,
+  "feuchte": 75.1,
+  "nox": 2.0,
+  "pm03": 971.0,
+  "pm1": 23.3,
+  "pm10": 44.5,
+  "pm25": 27.3,
   "smokeindex": 33.0,
-  "temperatur": 1.22,
-  "voc": 55.0
+  "temperatur": 1.2,
+  "voc": 76.0
  },
  "haus": {
   "carport": {
@@ -35,7 +35,7 @@
   }
  },
  "quelle": "Home Assistant 2026.11.0",
- "stand": "2026-11-28T16:25:00+01:00",
+ "stand": "2026-11-28T16:30:00+01:00",
  "verlauf": {
   "carport_h": {
    "24h": [
@@ -2045,10 +2045,10 @@
   }
  },
  "wetter": {
-  "lage": "exceptional",
+  "lage": "clear-night",
   "regen": false,
   "regen_seit": "2026-11-26T18:51:15+01:00",
-  "temperatur": 0.5,
-  "wind_kmh": 4.0
+  "temperatur": 0.4,
+  "wind_kmh": 0.0
  }
 }
