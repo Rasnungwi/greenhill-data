@@ -1,41 +1,41 @@
 {
  "aussenluft": {
-  "absolute_feuchte": 2.96,
+  "absolute_feuchte": 2.95,
   "brandampel": "gelb",
-  "co2": 476.0,
-  "feuchte": 73.63,
+  "co2": 474.0,
+  "feuchte": 73.56,
   "nox": 1.0,
-  "pm03": 1083.0,
-  "pm1": 28.8,
-  "pm10": 58.5,
-  "pm25": 36.1,
-  "smokeindex": 41.0,
+  "pm03": 965.0,
+  "pm1": 25.7,
+  "pm10": 48.0,
+  "pm25": 31.1,
+  "smokeindex": 34.0,
   "temperatur": -2.71,
-  "voc": 114.0
+  "voc": 78.0
  },
  "haus": {
   "carport": {
-   "feuchte": 71.5,
+   "feuchte": 70.8,
    "taupunkt": 0.3,
    "temperatur": -2.2
   },
   "keller": {
    "absolute_feuchte": 5.24,
    "entfeuchter": "steht",
-   "feuchte": 51.16,
-   "feuchte_differenz": 2.28,
+   "feuchte": 51.12,
+   "feuchte_differenz": 2.29,
    "hinweis": "Entfeuchter steht. Jetzt lüften, die Außenluft ist trockener.",
    "lueftung": "lueften",
    "schimmelrisiko": "gering",
    "takt_min": 0,
-   "taupunkt": 1.7,
+   "taupunkt": 1.6,
    "temperatur": 11.4,
    "wandfeuchte": 56.5,
    "zacken_4h": 1
   }
  },
  "quelle": "Home Assistant 2026.12.0",
- "stand": "2026-12-07T04:20:00+01:00",
+ "stand": "2026-12-07T04:25:00+01:00",
  "verlauf": {
   "carport_h": {
    "24h": [
