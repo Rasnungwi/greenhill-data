@@ -5,19 +5,19 @@
   "co2": 443.0,
   "feuchte": 89.84,
   "nox": 1.0,
-  "pm03": 73.0,
+  "pm03": 92.0,
   "pm1": 0.0,
   "pm10": 0.0,
   "pm25": 0.0,
-  "smokeindex": 15.0,
+  "smokeindex": 16.0,
   "temperatur": 7.4,
-  "voc": 240.0
+  "voc": 242.0
  },
  "haus": {
   "carport": {
    "feuchte": 91.8,
    "taupunkt": 4.6,
-   "temperatur": 6.4
+   "temperatur": 6.5
   },
   "keller": {
    "absolute_feuchte": 6.65,
@@ -29,13 +29,13 @@
    "schimmelrisiko": "erhoeht",
    "takt_min": 0,
    "taupunkt": 5.1,
-   "temperatur": 12.5,
+   "temperatur": 12.49,
    "wandfeuchte": 66.9,
    "zacken_4h": 0
   }
  },
  "quelle": "Home Assistant 2026.12.2",
- "stand": "2026-12-26T00:40:00+01:00",
+ "stand": "2026-12-26T00:45:00+01:00",
  "verlauf": {
   "carport_h": {
    "24h": [
